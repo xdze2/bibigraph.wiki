@@ -7,7 +7,7 @@ Info to show on nodes:
 - #generation: background color
 - journal:
     - initial basedJ: AP, N, Sc, ieee
-    - favicon?
+    - favicon: not so good because get Publisher favicon instead
 - citedby_count:
     - number
     - flashy star
