@@ -1,5 +1,15 @@
 # bibigraph
 
+## Could be done:
+
+- webapp -> full javascript, d3+svg
+- import from scopus 
+- clean code 
+- algo secondary links 
+- big graph layout:
+    - grp by authors
+    - family tree
+
 ## Graph vizu idea
 
 Info to show on nodes:
