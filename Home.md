@@ -2,13 +2,17 @@
 
 ## Could be done:
 
-- webapp -> full javascript, d3+svg
+- Webapp:
+    - d3+svg + vue.js
+    - full javascript
 - import from scopus 
 - clean code 
-- algo secondary links 
-- big graph layout:
+- Algo secondary links:
+    - [Transitive_reduction](https://en.wikipedia.org/wiki/Transitive_reduction)
+- Big graph layout:
     - grp by authors
-    - family tree
+    - family tree...?
+    - force layout with level constrain
 
 ## Graph vizu idea
 
